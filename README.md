@@ -1,12 +1,8 @@
-<div align="center">
-  <img height="35" src="https://github.com/fiyinekisola/fiyinekisola/blob/main/%E2%80%9D%20(1).png?raw=true" alt="fiyinekisola" />
-</div>
- 
-# Hi, I'm Fiyin 👋
+# Yo, I'm Fiyin 👋
  
 ## About Me
  
-I'm a computer science student at Yarm School who likes building things and making music. My main projects are:
+I'm a computer science student at Yarm School who likes building things and making music as a side hobby. My main projects are:
  
 - **FlashFlow**, a revision app for schools
 - **NoteMaster**, an all-around AI study, notes, flashcard and review tool
