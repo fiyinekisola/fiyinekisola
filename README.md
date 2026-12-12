@@ -35,7 +35,7 @@ A flashcard and revision app built as a school-friendly alternative to Quizlet, 
 - 🃏 Flashcards and quizzes, with explanations for wrong answers
 - 🎧 Audio overviews to listen to on the go
 
-**Stack:** TanStack Start, React, Vite, JavaScript, Tailwind CSS, Base44, GitHub Actions · **Licence:** Apache 2.0 · [Source](https://github.com/FlashFlow-Study/NoteMaster) · [Try it free](https://notemaster.flashflowstudy.com)
+**Stack:** TanStack Start, React, Vite, JavaScript, Tailwind CSS, Base44, GitHub Actions · **Licence:** Apache 2.0 · [Live site](https://notemaster.flashflowstudy.com) · [GitHub Page](https://github.com/FlashFlow-Study/NoteMaster)
  
 ## Tech Stack
  
