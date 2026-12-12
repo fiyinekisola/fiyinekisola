@@ -1,20 +1,63 @@
-<h1 align="left">fiyinekisola</h1>
-
-###
-
 <div align="center">
-  <img height="35" src="https://github.com/fiyinekisola/fiyinekisola/blob/main/%E2%80%9D%20(1).png?raw=true"  />
+  <img height="35" src="https://github.com/fiyinekisola/fiyinekisola/blob/main/%E2%80%9D%20(1).png?raw=true" alt="fiyinekisola" />
 </div>
+ 
+# Hi, I'm Fiyin 👋
+ 
+## About Me
+ 
+I'm a computer science student at Yarm School who likes building things and making music. My main projects are:
+ 
+- **FlashFlow**, a revision app for schools
+- **NoteMaster**, an all-around AI study, notes, flashcard and review tool
+ 
+Plus, I have plenty of random side projects that come out *eventually*.
+ 
+🔭 Working on FlashFlow and NoteMaster · 💬 Happy to help if you're stuck
+ 
+[![FlashFlow](https://img.shields.io/badge/FlashFlow-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flashflowstudy.com) [![NoteMaster](https://img.shields.io/badge/NoteMaster-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notemaster.flashflowstudy.com)
+ 
+## Selected Projects
+ 
+### [FlashFlow](https://github.com/FlashFlow-Study/FlashFlow)
+ 
+A flashcard and revision app built as a school-friendly alternative to Quizlet, and already used by students.
+ 
+- Flashcards, Learn mode, test mode and pronunciation practice
+- Class invites and homework assignments
+- Teacher dashboard for tracking completion and results
+ 
+**Stack:** React, TypeScript, JavaScript, Tailwind CSS, Base44, GitHub Actions · **Licence:** AGPL-3.0 · [Live site](https://flashflowstudy.com) · [Mock exam material](https://mocks.flashflowstudy.com)
+ 
+### [NoteMaster](https://github.com/FlashFlow-Study/NoteMaster)
+ 
+**Turn anything into understanding.** An AI study tool from FlashFlow Study that works from your own material. Add PDFs, links and notes to a notebook, then ask it questions.
+ 
+- 💬 Chat that answers from your sources, with citations you can check
+- 📝 Save answers as notes next to your sources
+- 📚 One-click study guides
+- 🃏 Flashcards and quizzes, with explanations for wrong answers
+- 🎧 Audio overviews to listen to on the go
 
-###
+**Stack:** TanStack Start, React, Vite, JavaScript, Tailwind CSS, Base44, GitHub Actions · **Licence:** Apache 2.0 · [Source](https://github.com/FlashFlow-Study/NoteMaster) · [Try it free](https://notemaster.flashflowstudy.com)
+ 
+## Tech Stack
+ 
+### Code
+ 
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+ 
+### Tools
 
-<p align="center">"there's an error in the code<something>"<br>"fix: I made a big mistake"<br>"CHATGPT HOW TO UNDO THIS"<br>"bro the repo is legit broken"<br>"NEW UPDATE: nuke project"<br><br>— fiyinekisola</p>
-
-###
-
-<p>👋 Yooo! I'm Fiyin, currently studying CS at Yarm School. I make loads of random projects that come out *eventually*.</p>
-
-I have a bigger project that I'm working on right now though, it's called *FlashFlow.* You can find it [here](https://github.com/FlashFlow-Study/FlashFlow/) or on the [website.](https://flashflowstudy.com)
-
-<p>Hit me up if you need help with something :)</p>
-
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Base44](https://img.shields.io/badge/Base44-FF6B35?style=for-the-badge&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+ 
+## A Brief (and unfortunately real) History of My Commits
+ 
+```text
+there's an error in the code <something>
+fix: I made a big mistake
+CHATGPT HOW TO UNDO THIS
+bro the repo is legit broken
+NEW UPDATE: nuke project
+```
+ 
