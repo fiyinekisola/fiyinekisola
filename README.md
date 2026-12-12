@@ -11,7 +11,7 @@ Plus, I have plenty of random side projects that come out *eventually*.
  
 🔭 Working on FlashFlow and NoteMaster · 💬 Happy to help if you're stuck
  
-[![FlashFlow](https://img.shields.io/badge/FlashFlow-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flashflowstudy.com) [![NoteMaster](https://img.shields.io/badge/NoteMaster-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notemaster.flashflowstudy.com) [![Portfolio](https://img.shields.io/badge/Portfolio-496B52?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fiyinekisola.github.io/Portfolio/)
+[![FlashFlow](https://img.shields.io/badge/FlashFlow-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flashflowstudy.com) [![NoteMaster](https://img.shields.io/badge/NoteMaster-B45309?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notemaster.flashflowstudy.com) [![Portfolio](https://img.shields.io/badge/Portfolio-496B52?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fiyinekisola.github.io/Portfolio/)
  
 ## Selected Projects
  
