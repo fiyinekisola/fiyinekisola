@@ -12,7 +12,18 @@ Plus, I have plenty of random side projects that come out *eventually*.
 🔭 Working on FlashFlow and NoteMaster · 💬 Happy to help if you're stuck
  
 [![FlashFlow](https://img.shields.io/badge/FlashFlow-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flashflowstudy.com) [![NoteMaster](https://img.shields.io/badge/NoteMaster-B45309?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notemaster.flashflowstudy.com) [![Portfolio](https://img.shields.io/badge/Portfolio-496B52?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fiyinekisola.github.io/Portfolio/)
- 
+
+## Organisation
+
+### [FlashFlow-Study](https://github.com/FlashFlow-Study)
+
+I run **FlashFlow-Study**, an open-source organisation building free, accessible, school-friendly study and revision software for students and teachers. Everything under the org is designed to make learning less bloated and more effective.
+
+- 🏫 Built specifically with schools, teachers, and students in mind
+- 🔓 Open-source tools with live web deployments and mock exam resources
+- 🛠️ Home to **FlashFlow**, **NoteMaster**, and upcoming educational tools
+
+[![GitHub Org](https://img.shields.io/badge/FlashFlow--Study-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FlashFlow-Study)
 ## Selected Projects
  
 ### [FlashFlow](https://github.com/FlashFlow-Study/FlashFlow)
@@ -56,5 +67,3 @@ CHATGPT HOW TO UNDO THIS
 bro the repo is legit broken
 NEW UPDATE: nuke project
 AAAAAAAAAAAAAAAAAAAAAAAAAA
-```
- 
