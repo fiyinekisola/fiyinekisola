@@ -10,7 +10,7 @@ I'm a computer science student at Yarm School who likes building things and maki
  
 Plus, I have plenty of random side projects that come out *eventually*.
  
-🔭 Working on FlashFlow, Nitpick and NoteMaster · 💬 Happy to help if you're stuck
+🔭 Working on FlashFlow, Nitpick and NoteMaster · 💬 Happy to help or chat
  
 [![FlashFlow](https://img.shields.io/badge/FlashFlow-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://flashflowstudy.com) [![NoteMaster](https://img.shields.io/badge/NoteMaster-B45309?style=for-the-badge&logo=googlechrome&logoColor=white)](https://notemaster.flashflowstudy.com) [![Nitpick](https://img.shields.io/badge/Nitpick-5271FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NitpickCode/Nitpick) [![Portfolio](https://img.shields.io/badge/Portfolio-496B52?style=for-the-badge&logo=googlechrome&logoColor=white)](https://fiyinekisola.github.io/Portfolio/) 
 
